@@ -1,0 +1,37 @@
+id_vendedor,nome,cargo,id_loja_alocado,data_admissao,meta_mensal
+1,Ana Silva,Vendedor Jr,1,2022-04-22,15000.0
+2,Carlos Souza,Vendedor Pl,2,2020-01-08,18000.0
+3,Maria Oliveira,Supervisor,3,2018-06-13,21000.0
+4,João Santos,Vendedor Jr,4,2020-02-07,15000.0
+5,Fernanda Lima,Vendedor Pl,5,2022-12-11,18000.0
+6,Pedro Costa,Supervisor,6,2019-11-16,21000.0
+7,Juliana Alves,Vendedor Jr,7,2021-11-15,15000.0
+8,Rafael Pereira,Vendedor Pl,8,2019-05-05,18000.0
+9,Camila Rocha,Supervisor,9,2019-12-18,21000.0
+10,Bruno Martins,Vendedor Jr,10,2022-05-24,15000.0
+11,Larissa Ferreira,Vendedor Pl,11,2022-07-19,18000.0
+12,Gustavo Carvalho,Supervisor,12,2021-06-08,21000.0
+13,Patrícia Gomes,Vendedor Jr,1,2019-09-16,15000.0
+14,Ricardo Nunes,Vendedor Pl,2,2018-01-28,18000.0
+15,Amanda Dias,Supervisor,3,2018-03-21,21000.0
+16,Felipe Barbosa,Vendedor Jr,4,2019-11-14,15000.0
+17,Tatiana Mendes,Vendedor Pl,5,2022-02-13,18000.0
+18,Rodrigo Cardoso,Supervisor,6,2021-10-15,21000.0
+19,Vanessa Ribeiro,Vendedor Jr,7,2022-05-18,15000.0
+20,Marcelo Araujo,Vendedor Pl,8,2018-11-24,18000.0
+21,Isabela Correia,Supervisor,9,2018-11-18,21000.0
+22,Leandro Teixeira,Vendedor Jr,10,2020-11-11,15000.0
+23,Priscila Monteiro,Vendedor Pl,11,2018-05-14,18000.0
+24,Eduardo Pinto,Supervisor,12,2019-08-01,21000.0
+25,Gabriela Lopes,Vendedor Jr,1,2020-09-25,15000.0
+26,Thiago Nascimento,Vendedor Pl,2,2019-09-04,18000.0
+27,Renata Moreira,Supervisor,3,2020-11-17,21000.0
+28,Danilo Vieira,Vendedor Jr,4,2022-04-05,15000.0
+29,Luciana Freitas,Vendedor Pl,5,2020-03-18,18000.0
+30,André Rodrigues,Supervisor,6,2022-01-20,21000.0
+31,Carolina Batista,Vendedor Jr,7,2020-08-01,15000.0
+32,Vitor Castro,Vendedor Pl,8,2018-06-27,18000.0
+33,Aline Melo,Supervisor,9,2020-04-02,21000.0
+34,Fábio Cunha,Vendedor Jr,10,2019-10-03,15000.0
+35,Simone Moura,Vendedor Pl,11,2018-12-16,18000.0
+36,Hugo Ramos,Supervisor,12,2018-09-25,21000.0

@@ -1,0 +1,61 @@
+id_produto,nome_produto,categoria,subcategoria,marca,custo_unitario,preco_sugerido
+1,Smartphones Samsung Mod.01,Eletronicos,Smartphones,Samsung,2451.19,3268.25
+2,Notebooks Apple Mod.02,Eletronicos,Notebooks,Apple,239.29,319.05
+3,Fones de Ouvido LG Mod.03,Eletronicos,Fones de Ouvido,LG,1139.36,1519.14
+4,Tablets Motorola Mod.04,Eletronicos,Tablets,Motorola,952.81,1270.41
+5,Smartphones Dell Mod.05,Eletronicos,Smartphones,Dell,2800.55,3734.06
+6,Notebooks Samsung Mod.06,Eletronicos,Notebooks,Samsung,2585.37,3447.16
+7,Fones de Ouvido Apple Mod.07,Eletronicos,Fones de Ouvido,Apple,3361.1,4481.46
+8,Tablets LG Mod.08,Eletronicos,Tablets,LG,462.23,616.31
+9,Smartphones Motorola Mod.09,Eletronicos,Smartphones,Motorola,1668.16,2224.22
+10,Notebooks Dell Mod.10,Eletronicos,Notebooks,Dell,256.52,342.03
+11,Fones de Ouvido Samsung Mod.11,Eletronicos,Fones de Ouvido,Samsung,936.35,1248.46
+12,Tablets Apple Mod.12,Eletronicos,Tablets,Apple,1968.53,2624.71
+13,Camisetas Hering Mod.01,Vestuario,Camisetas,Hering,28.62,63.59
+14,Calças Renner Mod.02,Vestuario,Calças,Renner,71.26,158.36
+15,Vestidos C&A Mod.03,Vestuario,Vestidos,C&A,182.9,406.44
+16,Calçados Zara Mod.04,Vestuario,Calçados,Zara,156.92,348.72
+17,Camisetas Hering Mod.05,Vestuario,Camisetas,Hering,76.61,170.24
+18,Calças Renner Mod.06,Vestuario,Calças,Renner,167.89,373.1
+19,Vestidos C&A Mod.07,Vestuario,Vestidos,C&A,222.39,494.19
+20,Calçados Zara Mod.08,Vestuario,Calçados,Zara,23.66,52.57
+21,Camisetas Hering Mod.09,Vestuario,Camisetas,Hering,221.49,492.2
+22,Calças Renner Mod.10,Vestuario,Calças,Renner,194.84,432.98
+23,Vestidos C&A Mod.11,Vestuario,Vestidos,C&A,106.26,236.14
+24,Calçados Zara Mod.12,Vestuario,Calçados,Zara,60.53,134.51
+25,Utensílios Tramontina Mod.01,Casa e Decoracao,Utensílios,Tramontina,421.33,766.05
+26,Decoração Leroy Merlin Mod.02,Casa e Decoracao,Decoração,Leroy Merlin,158.5,288.18
+27,Cama e Banho Tok&Stok Mod.03,Casa e Decoracao,Cama e Banho,Tok&Stok,55.23,100.41
+28,Organização Etna Mod.04,Casa e Decoracao,Organização,Etna,56.91,103.47
+29,Utensílios Tramontina Mod.05,Casa e Decoracao,Utensílios,Tramontina,374.86,681.57
+30,Decoração Leroy Merlin Mod.06,Casa e Decoracao,Decoração,Leroy Merlin,271.63,493.87
+31,Cama e Banho Tok&Stok Mod.07,Casa e Decoracao,Cama e Banho,Tok&Stok,357.77,650.49
+32,Organização Etna Mod.08,Casa e Decoracao,Organização,Etna,324.99,590.89
+33,Utensílios Tramontina Mod.09,Casa e Decoracao,Utensílios,Tramontina,243.05,441.9
+34,Decoração Leroy Merlin Mod.10,Casa e Decoracao,Decoração,Leroy Merlin,428.06,778.3
+35,Cama e Banho Tok&Stok Mod.11,Casa e Decoracao,Cama e Banho,Tok&Stok,176.26,320.47
+36,Organização Etna Mod.12,Casa e Decoracao,Organização,Etna,249.74,454.07
+37,Roupas Esportivas Nike Mod.01,Esportes,Roupas Esportivas,Nike,484.43,835.23
+38,Equipamentos Adidas Mod.02,Esportes,Equipamentos,Adidas,367.01,632.78
+39,Calçados Esportivos Penalty Mod.03,Esportes,Calçados Esportivos,Penalty,502.42,866.24
+40,Acessórios Olympikus Mod.04,Esportes,Acessórios,Olympikus,344.09,593.26
+41,Roupas Esportivas Nike Mod.05,Esportes,Roupas Esportivas,Nike,414.93,715.39
+42,Equipamentos Adidas Mod.06,Esportes,Equipamentos,Adidas,48.13,82.99
+43,Calçados Esportivos Penalty Mod.07,Esportes,Calçados Esportivos,Penalty,149.51,257.78
+44,Acessórios Olympikus Mod.08,Esportes,Acessórios,Olympikus,183.75,316.81
+45,Roupas Esportivas Nike Mod.09,Esportes,Roupas Esportivas,Nike,67.05,115.6
+46,Equipamentos Adidas Mod.10,Esportes,Equipamentos,Adidas,152.24,262.48
+47,Calçados Esportivos Penalty Mod.11,Esportes,Calçados Esportivos,Penalty,78.86,135.96
+48,Acessórios Olympikus Mod.12,Esportes,Acessórios,Olympikus,177.39,305.85
+49,Skincare Natura Mod.01,Beleza,Skincare,Natura,130.28,260.56
+50,Maquiagem O Boticário Mod.02,Beleza,Maquiagem,O Boticário,78.82,157.64
+51,Perfumes L'Oréal Mod.03,Beleza,Perfumes,L'Oréal,79.83,159.67
+52,Cabelos Avon Mod.04,Beleza,Cabelos,Avon,49.3,98.61
+53,Skincare Natura Mod.05,Beleza,Skincare,Natura,60.23,120.45
+54,Maquiagem O Boticário Mod.06,Beleza,Maquiagem,O Boticário,187.47,374.93
+55,Perfumes L'Oréal Mod.07,Beleza,Perfumes,L'Oréal,132.62,265.25
+56,Cabelos Avon Mod.08,Beleza,Cabelos,Avon,125.23,250.47
+57,Skincare Natura Mod.09,Beleza,Skincare,Natura,42.02,84.03
+58,Maquiagem O Boticário Mod.10,Beleza,Maquiagem,O Boticário,148.03,296.07
+59,Perfumes L'Oréal Mod.11,Beleza,Perfumes,L'Oréal,40.55,81.09
+60,Cabelos Avon Mod.12,Beleza,Cabelos,Avon,81.59,163.19

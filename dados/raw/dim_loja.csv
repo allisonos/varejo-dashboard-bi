@@ -1,0 +1,13 @@
+id_loja,nome_loja,cidade,estado,regiao,tipo_loja,tamanho_m2,data_inauguracao
+1,Loja São Paulo Centro,São Paulo,SP,Sudeste,Flagship,850,2018-03-10
+2,Loja São Paulo Vila Olímpia,São Paulo,SP,Sudeste,Flagship,780,2019-06-15
+3,Loja Rio de Janeiro,Rio de Janeiro,RJ,Sudeste,Standard,520,2017-11-20
+4,Loja Belo Horizonte,Belo Horizonte,MG,Sudeste,Standard,490,2020-02-08
+5,Loja Curitiba,Curitiba,PR,Sul,Standard,460,2019-09-01
+6,Loja Porto Alegre,Porto Alegre,RS,Sul,Express,280,2021-04-12
+7,Loja Salvador,Salvador,BA,Nordeste,Standard,430,2018-07-22
+8,Loja Recife,Recife,PE,Nordeste,Express,260,2022-01-15
+9,Loja Fortaleza,Fortaleza,CE,Nordeste,Express,250,2021-10-05
+10,Loja Manaus,Manaus,AM,Norte,Express,240,2022-06-30
+11,Loja Belém,Belém,PA,Norte,Express,230,2023-01-10
+12,Loja Campinas,Campinas,SP,Sudeste,Standard,500,2020-08-18
